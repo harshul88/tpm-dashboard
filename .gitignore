@@ -5,3 +5,6 @@ dist
 
 # TPM OS local config - never commit real config
 tpm.config.json
+
+# Claude Code personal settings (machine-specific)
+.claude/settings.local.json
